@@ -2,10 +2,9 @@
   /* Keep presentation controls out of the public portfolio, including when
      an older cached analytics bundle still creates them. */
   .demo-controls,
-  .analytics-demo-stop { display: none !important; }
+  .analytics-demo-stop,
+  .demo-cta { display: none !important; }
 
-  .demo-cta { margin-top: 16px; }
-  .demo-cta[hidden] { display: none; }
   .posthog-demo .loader { display: none; }
   .posthog-demo .project-card { position: relative; top: auto; transform: none; opacity: 1; }
   .posthog-demo .project-card__media img { transform: none; }
