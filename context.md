@@ -230,6 +230,7 @@ Breakpoints : `≤480`, `≤768`, `≤1024`, `≥1440`.
 ---
 
 ## 12. Journal
+- **2026-11-30** — Retrait visuel du bouton de contact ajouté près du CV par la démo PostHog. Règle CSS publiée et absence du bouton vérifiée sur le portfolio en mode démo après rechargement.
 - **2026-11-16** — À la demande d’Adam, retrait visuel du panneau de présentation PostHog et du bouton d’arrêt, y compris sur le lien de démo. Le portfolio conserve son apparence normale. Les règles sont prioritaires même avec un ancien bundle JavaScript en cache.
 - **2026-11-16** — Démo MMI étendue : panneau réservé au paramètre explicite, variantes du libellé CV via une vraie expérience PostHog, CTA piloté par feature flag, sondage natif noté sur 5, exceptions manuelles à messages fixes, heatmaps et mesures de performance. Mode démo statique et images projets chargées immédiatement pour les replays. Le formulaire affiche son véritable échec HTTP sans ouvrir la messagerie en démo ; le fallback ordinaire ne prétend plus que le message est envoyé. Tableau de bord dédié à sept graphiques, funnel sur une heure, trafic `demo_mode` uniquement. Tests isolés des données personnelles et du suivi hors démo.
 - **2026-11-16** — Présentation en cours : suppression du bandeau. PostHog est réservé au mode explicite `?posthog_demo=1` du présentateur, sans SDK ni suivi sur les visites ordinaires ; stockage en mémoire, bouton d’arrêt dans le footer et propriété `demo_mode` sur les événements de démonstration.
