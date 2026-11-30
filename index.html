@@ -28,11 +28,9 @@
         d.setAttribute('data-theme', t);
       } catch (e) { d.setAttribute('data-theme', 'dark'); }
       d.classList.add('js');
-      var demo = new URL(location.href).searchParams.get('posthog_demo') === '1';
-      if (demo) d.classList.add('posthog-demo');
       // Show the loader on first visit of the session (skip if reduced-motion).
       try {
-        var reduced = demo || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var seen = false; try { seen = !!sessionStorage.getItem('pf-loaded'); } catch (e) {}
         if (!reduced && !seen) d.classList.add('loading');
       } catch (e) {}
@@ -52,7 +50,6 @@
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/sections.css" />
   <link rel="stylesheet" href="css/responsive.css" />
-  <link rel="stylesheet" href="css/analytics.css?v=20261116-demo2" />
 </head>
 
 <body>
@@ -337,7 +334,6 @@
     <p class="ghost ghost--footer" data-ghost aria-hidden="true">Adam</p>
     <div class="wrap footer__inner">
       <p class="footer__copy" data-reveal>© 2026 Adam Laarais — Tous droits réservés.</p>
-      <button class="analytics-demo-stop" data-analytics-stop data-cursor type="button" hidden>Arrêter la démo PostHog</button>
       <button class="btn btn--outline footer__top" type="button" data-cursor data-magnetic data-scroll-top data-reveal>
         <span>Haut de page</span>
         <i class="ico" style="--ico:url(../assets/icons/arrow-up.svg)" aria-hidden="true"></i>
@@ -357,7 +353,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
   <script defer src="js/background.js"></script>
-  <script type="module" src="js/main.js?v=20261116-demo2"></script>
+  <script type="module" src="js/main.js?v=20261130"></script>
 </body>
 
 </html>
